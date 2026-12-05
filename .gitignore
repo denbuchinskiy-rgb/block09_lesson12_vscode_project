@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated pipeline outputs
+block09_lesson12_standalone_output/*
+!block09_lesson12_standalone_output/.gitkeep
